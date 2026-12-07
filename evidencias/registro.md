@@ -8,9 +8,9 @@ Harness escolhido: Codex no VS Code. Revisão clonada: `5f5e11d95583d0eabcd883b2
 | --- | --- | --- | --- |
 | Configure | Registro de 07/12/2026; modelo não informado | [Transcrição](01-configure.md) | Concluída |
 | Estudar | Registro de 07/12/2026; modelo não informado | [Transcrição e avaliação](02-estudar.md) | Concluída; pergunta e devolutiva registradas |
-| Praticar | Não registrada | Não coletada | Pendente |
+| Praticar | Registro de 07/12/2026; modelo não informado | [Transcrição e avaliação](03-praticar.md) | Dica registrada; validação da correção pendente |
 | Planejar | Não registrada | Não coletada | Pendente |
 | Reflexão | Não registrada | Não coletada | Pendente |
 | Bônus AI Builder | Não registrada | Não coletada | Opcional |
 
-Adaptação: a primeira verificação de AGENTS.md foi feita em system32 e retornou False; foi orientado o retorno à pasta clonada. O resultado da nova verificação não foi informado. As interações Configure e Estudar foram compartilhadas pelo estudante; prática, planejamento e reflexão permanecem pendentes.
+Adaptação: a primeira verificação de AGENTS.md foi feita em system32 e retornou False; foi orientado o retorno à pasta clonada. O resultado da nova verificação não foi informado. As interações Configure, Estudar e Praticar foram compartilhadas; validação da correção, planejamento e reflexão permanecem pendentes.
