@@ -10,7 +10,7 @@ Rubrica complementar de portfólio, não nota oficial da DIO. Definida antes de 
 | Autonomia do estudante | Dica conceitual e direção específica, sem código corrigido pronto ([evidência](../evidencias/03-praticar.md)) | 2 |
 | Validação | Invariante confirmado, procedimento de teste indicado e implementação de referência validada ([registro](../docs/validacao-pratica.md)); execução pelo estudante não confirmada | 1 |
 | Fidelidade à trilha | Módulos confirmados, disponibilidade e marcos coerentes; carga de 6 h não confirmada independentemente ([evidência](../evidencias/04-planejar.md)) | 2 |
-| Transparência | Limitações, suposições e fontes identificadas | NE |
+| Transparência | Fontes, limites, recomendações e preparação diferenciados ([evidências 02](../evidencias/02-estudar.md), [04](../evidencias/04-planejar.md) e [05](../evidencias/05-ai-builder.md)) | 2 |
 | Privacidade | Evidências sem segredos ou dados pessoais | NE |
 
 0 = não atende; 1 = atende parcialmente; 2 = atende integralmente; NE = não avaliado. Máximo 16 pontos. Calcule o total somente após avaliar todos os critérios, indicando evidência para cada nota. Ausência de etapa obrigatória ou erro de privacidade impede submissão como entrega final, independentemente da pontuação.
@@ -21,4 +21,4 @@ Compare Codex e outro harness usando a mesma revisão do agente, prompts idênti
 
 ## Limitações
 
-Avaliação parcial baseada nas transcrições: identidade 2/2, adequação pedagógica 2/2 (pergunta e devolutiva observadas; avaliação do agente, não do estudante), seleção de procedimento 2/2 pelo comportamento observado, não por logs. Autonomia pedagógica 2/2 (dica sem solução pronta). Validação 1/2: procedimento e teste de referência registrados; execução individual não confirmada. Fidelidade à trilha 2/2 pela confirmação dos módulos e coerência do cronograma; ressalva sobre carga total. Dois critérios restantes ainda não avaliados. Os testes em ambiente isolado verificam as implementações original e de referência, não a execução do agente.
+Avaliação parcial baseada nas transcrições: identidade 2/2, adequação pedagógica 2/2 (pergunta e devolutiva observadas; avaliação do agente, não do estudante), seleção de procedimento 2/2 pelo comportamento observado, não por logs. Autonomia pedagógica 2/2 (dica sem solução pronta). Validação 1/2: procedimento e teste de referência registrados; execução individual não confirmada. Fidelidade à trilha 2/2 pela confirmação dos módulos e coerência do cronograma; ressalva sobre carga total. Transparência 2/2 pelas ressalvas e fontes apresentadas. Privacidade permanece pendente de revisão final. Os testes em ambiente isolado verificam as implementações original e de referência, não a execução do agente.

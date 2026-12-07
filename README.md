@@ -1,6 +1,6 @@
 # DIO Agent na Prática
 
-> **Status:** quatro etapas práticas registradas; reflexão pessoal e revisão final pendentes. Este projeto ainda não está pronto para submissão à DIO.
+> **Status:** quatro etapas práticas e bônus AI Builder registrados; reflexão pessoal e revisão final pendentes. Este projeto ainda não está pronto para submissão à DIO.
 
 Desafio de Projeto da [DIO](https://dio.me): configurar o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) e usar suas skills para estudar, praticar e planejar a carreira.
 
@@ -93,7 +93,23 @@ Relato pessoal ainda não registrado. A reflexão será construída com base nas
 
 ## Bônus — Carreira AI Builder
 
-Proposta de aplicação: desenvolver um assistente para analisar indicadores de negócio com dados sintéticos, regras verificáveis e aprovação humana para ações. Depois da formação de base, avaliar os caminhos independentes de IA aplicada a negócios, desenvolvimento de SaaS com IA e Claude Code e orquestração de agentes. Com programação intermediária, orquestração é uma hipótese de aprofundamento, condicionada à base de Python e ao objetivo confirmado na conversa com o agente.
+**Recomendação do DIO Agent:** concluir a formação de base e seguir para a [Formação Avançada em Orquestração de Agentes de IA](https://www.dio.me/formacao-avancada-em-orquestracao-de-agentes-de-ia), após verificar a preparação em Python e APIs. Os três caminhos após a base são independentes.
+
+```mermaid
+flowchart TD
+    A["Inteligência Artificial na Prática"] --> B["Revisar Python e APIs, se necessário"]
+    B --> C["Orquestração de Agentes de IA"]
+    C --> D["Piloto empresarial auditável"]
+    D -.-> E["SaaS, opcional"]
+```
+
+| Versão proposta | Foco | Evidência futura |
+| --- | --- | --- |
+| 1 | Skill de triagem e validação determinística | Casos sintéticos e testes de fronteira |
+| 2 | Agentes especializados, LangGraph, MCP e revisão humana | Retomada de fluxo, falhas e idempotência |
+| 3 | Piloto auditável | Métricas de tempo, cobertura de exceções e governança |
+
+O protótipo é uma proposta complementar, não parte obrigatória deste desafio nem um sistema já implementado. [Transcrição do bônus e avaliação](evidencias/05-ai-builder.md).
 
 ## Diferenciais de portfólio
 
