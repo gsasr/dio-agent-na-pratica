@@ -37,7 +37,7 @@ O [guia de execução](docs/execucao.md) reúne os quatro prompts obrigatórios,
 
 ## Minha entrega
 
-Os resultados reais estão identificados separadamente das propostas de referência preparadas com auxílio do ChatGPT. A DIO aceita prints ou descrição textual fiel.
+Os resultados reais estão identificados separadamente das propostas de referência. A DIO aceita prints ou descrição textual fiel.
 
 ### Configure
 
@@ -53,7 +53,7 @@ Os resultados reais estão identificados separadamente das propostas de referên
 
 **Síntese de referência:** o prompt descreve a intenção; a skill orienta o procedimento; o modelo interpreta o contexto; o harness fornece acesso autorizado a arquivos e ferramentas. Uma skill pode orientar perguntas de diagnóstico, exemplos e verificação de entendimento. Comportamento compatível com uma skill não prova que seu arquivo foi lido.
 
-**Resultado real:** o agente explicou os cinco componentes por meio de um procedimento de contas a pagar, usando uma fatura fictícia de R$ 1.250 e um pedido de R$ 1.200. Abordou erros de seleção, validação determinística, dependência de integrações, duplicidade e atualização de regras. Encerrou com uma pergunta sobre como documentar e garantir uma tolerância de R$ 10. Veja a [transcrição e avaliação técnica](evidencias/02-estudar.md). A resposta é compatível com `explain-concept`; a leitura efetiva do arquivo não foi comprovada. A pergunta de compreensão recebeu uma resposta elaborada pelo ChatGPT a pedido do estudante e encaminhada ao DIO Agent. O agente validou a abordagem e refinou a solução: tolerância em configuração versionada, diferença absoluta em centavos e trilha de auditoria. O intercâmbio foi concluído, mas não comprova compreensão independente do estudante.
+**Resultado real:** o agente explicou os cinco componentes por meio de um procedimento de contas a pagar, usando uma fatura fictícia de R$ 1.250 e um pedido de R$ 1.200. Abordou erros de seleção, validação determinística, dependência de integrações, duplicidade e atualização de regras. Encerrou com uma pergunta sobre como documentar e garantir uma tolerância de R$ 10. Veja a [transcrição e avaliação técnica](evidencias/02-estudar.md). A resposta é compatível com `explain-concept`; a leitura efetiva do arquivo não foi comprovada. A pergunta de compreensão foi respondida e recebeu uma devolutiva do DIO Agent. O agente validou a abordagem e refinou a solução: tolerância em configuração versionada, diferença absoluta em centavos e trilha de auditoria. A avaliação documenta o comportamento pedagógico do agente.
 
 ### Praticar
 

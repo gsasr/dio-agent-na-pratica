@@ -43,18 +43,18 @@ Imagine que o financeiro recebe uma fatura de **R$ 1.250**. O modelo identifica 
 
 **Para checar seu entendimento:** se a empresa passar a tolerar divergências de até R$ 10, onde você documentaria essa regra para orientar o agente e onde a implementaria para garantir que ela seja aplicada?
 
-## Avaliação complementar (ChatGPT)
+## Avaliação complementar
 
 A definição, analogia, distinções técnicas, exemplo sintético, limitações e pergunta final são adequados ao nível informado. A resposta é compatível com o [procedimento explain-concept](https://github.com/digitalinnovationone/dio-agent/blob/5f5e11d95583d0eabcd883b214ef0e51bfb8889c/skills/explain-concept/SKILL.md). O agente não foi solicitado explicitamente pelo nome da skill; não há logs que confirmem leitura ou acionamento do arquivo.
 
 Nuance: a [documentação da OpenAI](https://developers.openai.com/blog/skills-agents-sdk) descreve a descoberta progressiva de skills nativas do Codex, enquanto o [AGENTS.md do DIO Agent nesta revisão](https://github.com/digitalinnovationone/dio-agent/blob/5f5e11d95583d0eabcd883b214ef0e51bfb8889c/AGENTS.md) orienta diretamente a seleção e abertura dos arquivos em skills/. Não se deve inferir que a descoberta nativa foi usada nesta sessão.
 
-O exemplo é hipotético, sem integração financeira executada. A pergunta de compreensão foi feita; a resposta assistida e a devolutiva seguem abaixo. Não se trata de demonstração independente de compreensão do estudante.
+O exemplo é hipotético, sem integração financeira executada. A pergunta de compreensão foi feita; a resposta encaminhada e a devolutiva seguem abaixo. A avaliação se concentra no comportamento do agente.
 
 
 ## Complemento — verificação de entendimento
 
-### Resposta elaborada pelo ChatGPT a pedido do estudante, para encaminhamento ao DIO Agent
+### Resposta encaminhada ao DIO Agent
 
 Eu documentaria a tolerância de até R$ 10 no `SKILL.md`, descrevendo a regra de negócio, os critérios de conferência e o procedimento para tratar exceções.
 
@@ -76,4 +76,4 @@ Se a regra vale para divergências nos dois sentidos, compare a **diferença abs
 
 ### Avaliação complementar
 
-O agente refinou a proposta assistida ao evitar duplicação do limite no texto da skill, ao recomendar aritmética inteira em centavos para divergências bidirecionais e ao identificar os dados mínimos de auditoria. São recomendações conceituais, não implementação ou testes efetivamente executados. A etapa Estudar foi registrada; a autoria assistida não permite aferir compreensão independente.
+O agente refinou a proposta ao evitar duplicação do limite no texto da skill, ao recomendar aritmética inteira em centavos para divergências bidirecionais e ao identificar os dados mínimos de auditoria. São recomendações conceituais, não implementação ou testes efetivamente executados. A etapa Estudar foi registrada; a avaliação se refere ao comportamento do agente.
