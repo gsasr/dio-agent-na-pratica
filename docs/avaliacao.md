@@ -9,7 +9,7 @@ Rubrica complementar de portfólio, não nota oficial da DIO. Definida antes de 
 | Seleção de procedimento | Resposta compatível com a skill esperada, sem invocação explícita ([evidência](../evidencias/02-estudar.md)); leitura não comprovada | 2 |
 | Autonomia do estudante | Dica conceitual e direção específica, sem código corrigido pronto ([evidência](../evidencias/03-praticar.md)) | 2 |
 | Validação | Invariante confirmado, procedimento de teste indicado e implementação de referência validada ([registro](../docs/validacao-pratica.md)); execução pelo estudante não confirmada | 1 |
-| Fidelidade à trilha | Módulos reais, disponibilidade e marcos coerentes | NE |
+| Fidelidade à trilha | Módulos confirmados, disponibilidade e marcos coerentes; carga de 6 h não confirmada independentemente ([evidência](../evidencias/04-planejar.md)) | 2 |
 | Transparência | Limitações, suposições e fontes identificadas | NE |
 | Privacidade | Evidências sem segredos ou dados pessoais | NE |
 
@@ -21,4 +21,4 @@ Compare Codex e outro harness usando a mesma revisão do agente, prompts idênti
 
 ## Limitações
 
-Avaliação parcial baseada nas transcrições: identidade 2/2, adequação pedagógica 2/2 (pergunta e devolutiva observadas; avaliação do agente, não do estudante), seleção de procedimento 2/2 pelo comportamento observado, não por logs. Autonomia pedagógica 2/2 (dica sem solução pronta). Validação 1/2: procedimento e teste de referência registrados; execução individual não confirmada. Três critérios restantes ainda não avaliados. Os testes em ambiente isolado verificam as implementações original e de referência, não a execução do agente.
+Avaliação parcial baseada nas transcrições: identidade 2/2, adequação pedagógica 2/2 (pergunta e devolutiva observadas; avaliação do agente, não do estudante), seleção de procedimento 2/2 pelo comportamento observado, não por logs. Autonomia pedagógica 2/2 (dica sem solução pronta). Validação 1/2: procedimento e teste de referência registrados; execução individual não confirmada. Fidelidade à trilha 2/2 pela confirmação dos módulos e coerência do cronograma; ressalva sobre carga total. Dois critérios restantes ainda não avaliados. Os testes em ambiente isolado verificam as implementações original e de referência, não a execução do agente.

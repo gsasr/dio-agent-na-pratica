@@ -1,6 +1,6 @@
 # DIO Agent na Prática
 
-> **Status:** configuração, estudo e prática registrados; planejamento e reflexão pendentes. Este projeto ainda não está pronto para submissão à DIO.
+> **Status:** quatro etapas práticas registradas; reflexão pessoal e revisão final pendentes. Este projeto ainda não está pronto para submissão à DIO.
 
 Desafio de Projeto da [DIO](https://dio.me): configurar o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) e usar suas skills para estudar, praticar e planejar a carreira.
 
@@ -74,18 +74,18 @@ Teste diagnóstico reproduzível: `node docs/teste-original.mjs`. O código veri
 
 ### Planejar
 
-**Proposta de referência:** quatro semanas, com cinco horas disponíveis por semana (20 horas planejadas, não carga horária oficial).
+**Plano produzido pelo DIO Agent:** quatro semanas, cinco horas por semana, total de 20 horas: 8 h para a formação e margem, 10 h de prática empresarial e 2 h de avaliação. A prática evolui um protótipo local de triagem de faturas fictícias.
 
-| Semana | Módulo / foco | Horas | Marco verificável |
-| --- | --- | ---: | --- |
-| 1 | Entendendo a IA Que Você Já Usa | 5 | Distinguir chatbot, copiloto, agente e harness |
-| 2 | Prompt e Contexto: Pedindo Bem à IA | 5 | Comparar prompts e documentar efeitos do contexto |
-| 3 | Seu Primeiro Assistente e o Próximo Passo | 5 | Configurar o agente e registrar as interações |
-| 4 | Consolidação e revisão (complemento) | 5 | Validar resultados, revisar evidências e finalizar README |
+| Semana | Trilha / foco | Entregável complementar | Horas |
+| --- | --- | --- | ---: |
+| 1 | Entendendo a IA Que Você Já Usa | Fluxo e seis faturas fictícias | 5 |
+| 2 | Prompt e Contexto: Pedindo Bem à IA | Prompts versionados e comparação de resultados | 5 |
+| 3 | Seu Primeiro Assistente e o Próximo Passo | Skill, ferramenta simulada e testes | 5 |
+| 4 | Consolidação e entrega do projeto oficial | Evidências, README e reprodução de três cenários | 5 |
 
-A semana 4 é uma proposta complementar, não um módulo oficial. A distribuição precisa ser reconciliada com a carga e progresso reais da matrícula. Se o agente não conseguir consultar a trilha, fornecer a lista diretamente.
+Cada semana reserva 2 h de formação, 2 h 30 min de prática e 30 min de avaliação. A página oficial confirma três módulos com três atividades cada; a carga de 6 h foi citada pelo agente, mas não confirmada independentemente nesta revisão. A quarta semana não é um módulo oficial. O plano é uma proposta a executar, não comprovação de conclusão da formação ou do protótipo.
 
-**Plano real produzido pelo agente:** ainda não coletado.
+**Resultado real:** planejamento registrado. [Transcrição integral e avaliação](evidencias/04-planejar.md).
 
 ### Como foi para você
 
