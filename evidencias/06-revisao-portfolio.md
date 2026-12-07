@@ -11,7 +11,7 @@ O agente reconheceu as quatro interações, mas não recomendou submissão antes
 | Prioridade | Recomendação | Tratamento |
 | --- | --- | --- |
 | P0 | Formato de evidências | Alternativa textual autorizada pelo enunciado da atividade; [trecho registrado](../docs/requisitos-entrega.md). |
-| P0 | Relato pessoal | Pendente de confirmação do estudante. |
+| P0 | Relato pessoal | Aprovado pelo estudante e incorporado ao [README](../README.md#como-foi-para-você). |
 | P1 | Precisão da rubrica | Critério renomeado para aderência ao procedimento observado; leitura efetiva não aferida. |
 | P1 | Arquitetura | Distinção entre instruções, skills e ferramentas. |
 | P2 | Reprodução e redundância | Dois comandos reunidos em uma página; diagnóstico passou a conferir também valores obtidos. |

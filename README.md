@@ -1,6 +1,6 @@
 # DIO Agent na Prática
 
-> **Status:** quatro etapas práticas, bônus AI Builder e revisão de portfólio registrados; relato pessoal pendente. Este projeto ainda não está pronto para submissão à DIO.
+> **Status:** entrega preparada e revisada, com as quatro etapas obrigatórias, relato pessoal e bônus documentados. Submissão do link na DIO pendente.
 
 Desafio de Projeto da [DIO](https://dio.me): configurar o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) e usar suas skills para estudar, praticar e planejar a carreira.
 
@@ -84,7 +84,15 @@ Cada semana reserva 2 h de formação, 2 h 30 min de prática e 30 min de avalia
 
 ### Como foi para você
 
-Relato pessoal ainda não registrado. A reflexão será construída com base nas interações efetivas, nas dificuldades, nas adaptações do ambiente e no aprendizado do estudante, sem atribuir experiências não confirmadas.
+A experiência com o DIO Agent permitiu explorar, na prática, a configuração e utilização de agentes de inteligência artificial no VS Code com o Codex.
+
+Ao longo do desafio, aprofundei os conceitos de skills, modelos, ferramentas e harnesses, explorei a abordagem de orientação pedagógica para resolução de problemas de programação e estruturei um plano de estudos direcionado à aplicação empresarial da inteligência artificial.
+
+Como diferencial, ampliei o escopo do projeto com critérios de avaliação, testes reproduzíveis, documentação técnica e uma revisão crítica do próprio portfólio.
+
+Um dos aspectos mais relevantes da experiência foi compreender a importância de combinar a capacidade interpretativa dos agentes com validações determinísticas, governança, rastreabilidade e supervisão humana.
+
+Como próximo passo, pretendo aprofundar meus conhecimentos em orquestração de agentes de IA, buscando desenvolver soluções empresariais confiáveis e capazes de gerar valor mensurável.
 
 ## Bônus — Carreira AI Builder
 
