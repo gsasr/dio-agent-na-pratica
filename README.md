@@ -1,6 +1,6 @@
 # DIO Agent na Prática
 
-> **Status:** configuração registrada; demais etapas de execução no Codex e evidências pendentes. Este projeto ainda não está pronto para submissão à DIO.
+> **Status:** configuração e estudo registrados; prática, planejamento e reflexão pendentes. Este projeto ainda não está pronto para submissão à DIO.
 
 Desafio de Projeto da [DIO](https://dio.me): configurar o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) e usar suas skills para estudar, praticar e planejar a carreira.
 
@@ -53,7 +53,7 @@ Os resultados reais estão identificados separadamente das propostas de referên
 
 **Síntese de referência:** o prompt descreve a intenção; a skill orienta o procedimento; o modelo interpreta o contexto; o harness fornece acesso autorizado a arquivos e ferramentas. Uma skill pode orientar perguntas de diagnóstico, exemplos e verificação de entendimento. Comportamento compatível com uma skill não prova que seu arquivo foi lido.
 
-**Resultado real:** ainda não coletado.
+**Resultado real:** o agente explicou os cinco componentes por meio de um procedimento de contas a pagar, usando uma fatura fictícia de R$ 1.250 e um pedido de R$ 1.200. Abordou erros de seleção, validação determinística, dependência de integrações, duplicidade e atualização de regras. Encerrou com uma pergunta sobre como documentar e garantir uma tolerância de R$ 10. Veja a [transcrição e avaliação técnica](evidencias/02-estudar.md). A resposta é compatível com `explain-concept`; a leitura efetiva do arquivo não foi comprovada. A resposta pessoal à pergunta de compreensão permanece pendente.
 
 ### Praticar
 

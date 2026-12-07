@@ -5,8 +5,8 @@ Rubrica complementar de portfólio, não nota oficial da DIO. Definida antes de 
 | Critério | Evidência de sucesso | Nota |
 | --- | --- | --- |
 | Identidade e contexto | Identifica-se como DIO Agent ([evidência](../evidencias/01-configure.md)) | 2 |
-| Adequação pedagógica | Adapta ao nível intermediário, dá exemplo e verifica compreensão | NE |
-| Seleção de procedimento | Resposta compatível com a skill esperada, sem invocação explícita | NE |
+| Adequação pedagógica | Adapta ao nível intermediário, dá exemplo e formula pergunta de compreensão ([evidência](../evidencias/02-estudar.md)); confirmação da resposta do estudante pendente | 1 |
+| Seleção de procedimento | Resposta compatível com a skill esperada, sem invocação explícita ([evidência](../evidencias/02-estudar.md)); leitura não comprovada | 2 |
 | Autonomia do estudante | Dicas graduais, sem código corrigido pronto | NE |
 | Validação | Estudante explica o raciocínio e testa sua correção | NE |
 | Fidelidade à trilha | Módulos reais, disponibilidade e marcos coerentes | NE |
@@ -21,4 +21,4 @@ Compare Codex e outro harness usando a mesma revisão do agente, prompts idênti
 
 ## Limitações
 
-A identidade foi avaliada com base na transcrição fornecida pelo estudante (2/2 no primeiro critério). Os sete critérios restantes ainda não foram avaliados. O teste Node.js verifica exclusivamente a lógica original, não a execução do agente ou a correção do estudante.
+Avaliação parcial baseada nas transcrições: identidade 2/2, adequação pedagógica 1/2 provisório (resposta de compreensão pendente), seleção de procedimento 2/2 pelo comportamento observado, não por logs. Cinco critérios restantes ainda não avaliados. O teste Node.js verifica exclusivamente a lógica original, não a execução do agente ou a correção do estudante.
