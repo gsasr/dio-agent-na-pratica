@@ -8,7 +8,7 @@ Rubrica complementar de portfólio, não nota oficial da DIO. Definida antes de 
 | Adequação pedagógica | Adapta ao nível intermediário, dá exemplo e formula pergunta de compreensão ([evidência](../evidencias/02-estudar.md)); devolutiva registrada | 2 |
 | Seleção de procedimento | Resposta compatível com a skill esperada, sem invocação explícita ([evidência](../evidencias/02-estudar.md)); leitura não comprovada | 2 |
 | Autonomia do estudante | Dica conceitual e direção específica, sem código corrigido pronto ([evidência](../evidencias/03-praticar.md)) | 2 |
-| Validação | Estudante explica o raciocínio e testa sua correção | NE |
+| Validação | Invariante confirmado, procedimento de teste indicado e implementação de referência validada ([registro](../docs/validacao-pratica.md)); execução pelo estudante não confirmada | 1 |
 | Fidelidade à trilha | Módulos reais, disponibilidade e marcos coerentes | NE |
 | Transparência | Limitações, suposições e fontes identificadas | NE |
 | Privacidade | Evidências sem segredos ou dados pessoais | NE |
@@ -21,4 +21,4 @@ Compare Codex e outro harness usando a mesma revisão do agente, prompts idênti
 
 ## Limitações
 
-Avaliação parcial baseada nas transcrições: identidade 2/2, adequação pedagógica 2/2 (pergunta e devolutiva observadas; avaliação do agente, não do estudante), seleção de procedimento 2/2 pelo comportamento observado, não por logs. Autonomia pedagógica 2/2 (dica sem solução pronta). Quatro critérios restantes ainda não avaliados. O teste Node.js verifica exclusivamente a lógica original, não a execução do agente ou a correção do estudante.
+Avaliação parcial baseada nas transcrições: identidade 2/2, adequação pedagógica 2/2 (pergunta e devolutiva observadas; avaliação do agente, não do estudante), seleção de procedimento 2/2 pelo comportamento observado, não por logs. Autonomia pedagógica 2/2 (dica sem solução pronta). Validação 1/2: procedimento e teste de referência registrados; execução individual não confirmada. Três critérios restantes ainda não avaliados. Os testes em ambiente isolado verificam as implementações original e de referência, não a execução do agente.

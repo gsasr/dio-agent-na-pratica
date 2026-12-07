@@ -31,4 +31,55 @@ A resposta é consistente com o [procedimento unblock-challenge na revisão clon
 
 O caso N=2 é o menor inteiro positivo que distingue os comportamentos; N=1 isoladamente não detecta a falha. N=0 foi corretamente condicionado ao domínio do enunciado. A sequência desejada ilustra o invariante: após processar i, o acumulador representa a soma de 1 até i.
 
-A dica foi coletada. Os resultados da execução da correção e a devolutiva posterior ainda não foram registrados. Os valores acima são esperados, não resultados de testes da versão corrigida.
+A dica foi coletada. Os valores acima são esperados. A devolutiva posterior e a validação complementar estão registradas a seguir.
+
+
+## Continuação da interação
+
+### Resposta encaminhada ao DIO Agent
+
+Entendi que a variável soma deve funcionar como um acumulador, preservando o resultado das iterações anteriores e incorporando o valor da iteração atual.
+
+Ao final de cada iteração, soma deve representar o total de todos os números inteiros de 1 até o valor atual de i. Esse comportamento pode ser entendido como um invariante do laço.
+
+Para N = 3, o acumulador começa em 0 e evolui para 1, 3 e 6.
+
+Quero agora validar a correção na prática. Oriente-me a executar os casos de teste propostos no ambiente local, considerando que gets() e print() são funções específicas do ambiente da DIO.
+
+### Devolutiva do DIO Agent
+
+Seu invariante está correto. Para validar sua correção localmente, você pode usar o **Node.js** e criar duas funções que imitam `gets()` e `print()`. Assim, você testa o mesmo código que vai rodar na DIO.
+
+Salve sua versão corrigida em `desafio-local.js` e adicione este trecho **no início do arquivo**:
+
+```js
+const fs = require("node:fs");
+const linhas = fs.readFileSync(0, "utf8").split(/\r?\n/);
+let proximaLinha = 0;
+
+function gets() {
+  return linhas[proximaLinha++];
+}
+
+function print(valor) {
+  console.log(valor);
+}
+```
+
+O `0` em `readFileSync` representa a **entrada padrão**. No PowerShell, o `|` envia o texto à esquerda para essa entrada. Execute os comandos na pasta onde você salvou o arquivo.
+
+| Comando no PowerShell | Saída esperada |
+| --- | --- |
+| `'1' \| node .\desafio-local.js` | `1` |
+| `'2' \| node .\desafio-local.js` | `3` |
+| `'3' \| node .\desafio-local.js` | `6` |
+| `'5' \| node .\desafio-local.js` | `15` |
+| `'0' \| node .\desafio-local.js` | `0`, se o enunciado aceitar essa entrada |
+
+Comece pelo `2`. É o menor caso que revela o erro original: sobrescrever daria `2`, enquanto acumular dá `3`. Se o resultado para `3` ficar diferente do esperado, coloque temporariamente `console.error({ i, soma })` logo após a atribuição dentro do laço e confira se os totais são `1`, `3` e `6`.
+
+Na hora de enviar à DIO, cole apenas o código do desafio. A plataforma já fornece `gets()` e `print()`.
+
+## Validação complementar
+
+Foi realizada em ambiente isolado com Node.js v22.16.0, usando uma implementação corrigida de referência e as funções de entrada e saída propostas. Seis casos passaram. Veja [registro e reprodução](../docs/validacao-pratica.md). A extensão .cjs evita conflitos com o modo ES Modules. Não houve confirmação de execução no computador do estudante ou submissão do código à DIO.

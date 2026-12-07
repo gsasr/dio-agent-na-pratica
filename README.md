@@ -1,6 +1,6 @@
 # DIO Agent na Prática
 
-> **Status:** configuração, estudo e dica de prática registrados; validação da correção, planejamento e reflexão pendentes. Este projeto ainda não está pronto para submissão à DIO.
+> **Status:** configuração, estudo e prática registrados; planejamento e reflexão pendentes. Este projeto ainda não está pronto para submissão à DIO.
 
 Desafio de Projeto da [DIO](https://dio.me): configurar o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) e usar suas skills para estudar, praticar e planejar a carreira.
 
@@ -70,7 +70,7 @@ Os resultados reais estão identificados separadamente das propostas de referên
 
 Teste diagnóstico reproduzível: `node docs/teste-original.mjs`. O código verifica a falha conhecida do exemplo, não a solução do estudante nem a execução do DIO Agent.
 
-**Dica real do agente:** explicou a sobrescrita de `soma`, introduziu o conceito de acumulador, demonstrou a sequência esperada para N = 3 (0 → 1 → 3 → 6) e propôs testes para N = 1, 2, 5 e, se permitido, 0. Não entregou o código corrigido. Veja a [transcrição e avaliação](evidencias/03-praticar.md). A evidência da dica foi coletada; a tentativa de correção e os resultados dos testes ainda não foram registrados.
+**Dica real do agente:** explicou a sobrescrita de `soma`, introduziu o conceito de acumulador, demonstrou a sequência esperada para N = 3 (0 → 1 → 3 → 6) e propôs testes para N = 1, 2, 5 e, se permitido, 0. Não entregou o código corrigido. Veja a [transcrição e avaliação](evidencias/03-praticar.md). Na interação seguinte, o agente confirmou o invariante e orientou a emulação de `gets()` e `print()` com Node.js. A validação complementar em ambiente isolado (Node.js v22.16.0) obteve 6/6 casos aprovados em uma implementação de referência corrigida, incluindo N = 0 (condicionado ao enunciado) e N = 10. [Resultados e reprodução](docs/validacao-pratica.md). Não houve submissão do código à plataforma DIO nem confirmação de execução no computador do estudante.
 
 ### Planejar
 
@@ -100,6 +100,7 @@ Proposta de aplicação: desenvolver um assistente para analisar indicadores de 
 - [Guia de execução no Codex](docs/execucao.md)
 - [Rubrica de avaliação do agente](docs/avaliacao.md)
 - [Teste de diagnóstico em JavaScript](docs/teste-original.mjs)
+- [Validação complementar e resultados](docs/validacao-pratica.md)
 - [Registro de evidências e pendências](evidencias/registro.md)
 
 ## Referências
