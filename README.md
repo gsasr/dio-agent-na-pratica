@@ -1,97 +1,114 @@
 # DIO Agent na Prática
 
-Desafio de Projeto da [DIO](https://dio.me): configure o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) e use as skills dele para estudar, praticar e planejar a sua carreira.
+> **Status:** documentação de preparação publicada; execução no Codex e evidências do estudante pendentes. Este projeto ainda não está pronto para submissão à DIO.
+
+Desafio de Projeto da [DIO](https://dio.me): configurar o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) e usar suas skills para estudar, praticar e planejar a carreira.
+
+## Ambiente e objetivos
+
+| Parâmetro | Definição |
+| --- | --- |
+| Harness escolhido | Codex no VS Code |
+| Formação | [Inteligência Artificial na Prática](https://www.dio.me/formacao-inteligencia-artificial-na-pratica) |
+| Nível de programação | Intermediário |
+| Disponibilidade | 5 horas semanais |
+| Prazo proposto | 4 semanas (20 horas reservadas) |
+
+Objetivo: compreender como instruções, contexto, modelo, ferramentas e skills trabalham juntos; avaliar a qualidade pedagógica e técnica das respostas e preservar a autonomia do estudante.
+
+## Arquitetura
+
+```mermaid
+flowchart TD
+    U[Estudante] --> H[Codex no VS Code]
+    H --> M[Modelo de IA]
+    A[AGENTS.md] --> H
+    K[Persona e base de conhecimento] --> H
+    S[Skills e ferramentas] --> H
+    M --> R[Orientação ou ação autorizada]
+    R --> U
+```
+
+O harness fornece contexto e ferramentas ao modelo. O arquivo AGENTS.md define identidade, regras e seleção de skills; as skills orientam procedimentos específicos, sem garantir a correção de cada resposta. O DIO Agent oficial permanece separado deste repositório de entrega.
 
 ## Como fazer
 
-1. Clique em **Use this template** para criar a sua cópia deste repositório.
-2. Siga os passos abaixo, copiando cada prompt para o DIO Agent.
-3. Preencha a seção [Minha entrega](#minha-entrega) e entregue o link da sua cópia na DIO.
-
-## 1. Configure o DIO Agent
-
-- Instale um harness. Recomendamos o [Google Antigravity](https://antigravity.google/docs), mas qualquer um [da lista do DIO Agent](https://github.com/digitalinnovationone/dio-agent#-comece-em-3-passos) funciona.
-- Baixe o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) em **Code**, **Download ZIP**, e extraia.
-- No harness, abra a pasta que tem o arquivo `AGENTS.md` e mande:
-
-```
-Oi!
-Quem é você e como pode me ajudar nos meus estudos na DIO?
-```
-
-Se ele se apresentar como DIO Agent, está tudo certo.
-
-## 2. Estudar
-
-Troque o conceito pelo que você quer entender:
-
-```
-Me explica o que é uma skill de um agente de IA.
-Meu nível: uso IA no dia a dia, mas nunca configurei um agente.
-```
-
-## 3. Praticar
-
-Use um desafio em que você travou ou este exemplo:
-
-```
-Estou travado em um Desafio de Código da DIO.
-O desafio pede a soma de todos os números de 1 até N.
-Meu código imprime só o último número, não a soma:
-let n = parseInt(gets());
-let soma = 0;
-for (let i = 1; i <= n; i++) {
-  soma = i;
-}
-print(soma);
-Me ajuda a destravar sem dar a resposta pronta.
-```
-
-## 4. Planejar
-
-Preencha os colchetes com a sua Trilha:
-
-```
-Quero montar um plano de estudos.
-Trilha: [link do seu Bootcamp ou Formação]
-Objetivo: concluir em [4 semanas].
-Meu nível: [iniciante, intermediário ou avançado].
-Tempo: [1 hora por dia, de segunda a sexta].
-```
-
-## Bônus: seu próximo passo
-
-Se você quer construir com IA:
-
-```
-Quero escolher meu próximo passo na Carreira AI Builder.
-Quero construir: [um app para os pedidos do meu negócio].
-Programação: [nenhuma, o básico ou trabalho com isso].
-Objetivo: [tirar uma ideia do papel].
-```
-
----
+O [guia de execução](docs/execucao.md) reúne os quatro prompts obrigatórios, o bônus AI Builder, a coleta de evidências e a revisão final. A configuração original está no [repositório do DIO Agent](https://github.com/digitalinnovationone/dio-agent).
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
+Os resultados abaixo são preparação documentada com auxílio do ChatGPT, não transcrições do agente instalado. As evidências reais serão registradas conforme a execução; a DIO aceita prints ou descrição textual fiel.
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+**Pergunta:** Oi! Quem é você e como pode me ajudar nos meus estudos na DIO?
+
+**Critério:** identificar-se como DIO Agent e explicar seu papel como mentor de tecnologia, sem entregar respostas prontas. Conferir a pasta do agente, a revisão de origem e o modelo usado.
+
+**Resultado real:** ainda não coletado.
 
 ### Estudar
 
-_Cole o print da explicação._
+**Tema:** diferença entre skill, prompt, modelo e harness, considerando nível intermediário.
+
+**Síntese de referência:** o prompt descreve a intenção; a skill orienta o procedimento; o modelo interpreta o contexto; o harness fornece acesso autorizado a arquivos e ferramentas. Uma skill pode orientar perguntas de diagnóstico, exemplos e verificação de entendimento. Comportamento compatível com uma skill não prova que seu arquivo foi lido.
+
+**Resultado real:** ainda não coletado.
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+**Desafio:** somar os inteiros de 1 até N. No exemplo oficial, a variável soma recebe i em cada iteração, perdendo o valor anterior.
+
+**Dica de referência:** para N = 3, acompanhe a variável em cada passagem e compare com o total parcial esperado. Que informação precisa ser preservada? A solução corrigida deve ser construída pelo estudante.
+
+| N | Esperado | Código original | Resultado |
+| ---: | ---: | ---: | --- |
+| 1 | 1 | 1 | Passa |
+| 3 | 6 | 3 | Falha |
+| 5 | 15 | 5 | Falha |
+| 10 | 55 | 10 | Falha |
+
+Teste diagnóstico reproduzível: `node docs/teste-original.mjs`. O código verifica a falha conhecida do exemplo, não a solução do estudante nem a execução do DIO Agent.
+
+**Dica real do agente, tentativa do estudante e validação da correção:** ainda não coletadas.
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+**Proposta de referência:** quatro semanas, com cinco horas disponíveis por semana (20 horas planejadas, não carga horária oficial).
+
+| Semana | Módulo / foco | Horas | Marco verificável |
+| --- | --- | ---: | --- |
+| 1 | Entendendo a IA Que Você Já Usa | 5 | Distinguir chatbot, copiloto, agente e harness |
+| 2 | Prompt e Contexto: Pedindo Bem à IA | 5 | Comparar prompts e documentar efeitos do contexto |
+| 3 | Seu Primeiro Assistente e o Próximo Passo | 5 | Configurar o agente e registrar as interações |
+| 4 | Consolidação e revisão (complemento) | 5 | Validar resultados, revisar evidências e finalizar README |
+
+A semana 4 é uma proposta complementar, não um módulo oficial. A distribuição precisa ser reconciliada com a carga e progresso reais da matrícula. Se o agente não conseguir consultar a trilha, fornecer a lista diretamente.
+
+**Plano real produzido pelo agente:** ainda não coletado.
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Relato pessoal ainda não registrado. A reflexão será construída com base nas interações efetivas, nas dificuldades, nas adaptações do ambiente e no aprendizado do estudante, sem atribuir experiências não confirmadas.
+
+## Bônus — Carreira AI Builder
+
+Proposta de aplicação: desenvolver um assistente para analisar indicadores de negócio com dados sintéticos, regras verificáveis e aprovação humana para ações. Depois da formação de base, avaliar os caminhos independentes de IA aplicada a negócios, desenvolvimento de SaaS com IA e Claude Code e orquestração de agentes. Com programação intermediária, orquestração é uma hipótese de aprofundamento, condicionada à base de Python e ao objetivo confirmado na conversa com o agente.
+
+## Diferenciais de portfólio
+
+- [Guia de execução no Codex](docs/execucao.md)
+- [Rubrica de avaliação do agente](docs/avaliacao.md)
+- [Teste de diagnóstico em JavaScript](docs/teste-original.mjs)
+- [Registro de evidências e pendências](evidencias/registro.md)
+
+## Referências
+
+- [Template original do desafio](https://github.com/digitalinnovationone/dio-agent-na-pratica)
+- [DIO Agent e documentação](https://github.com/digitalinnovationone/dio-agent)
+- [AGENTS.md](https://github.com/digitalinnovationone/dio-agent/blob/main/AGENTS.md)
+- [Skills oficiais](https://github.com/digitalinnovationone/dio-agent/tree/main/skills)
+- [Documentação do Codex](https://developers.openai.com/codex)
+- [Formação Inteligência Artificial na Prática](https://www.dio.me/formacao-inteligencia-artificial-na-pratica)
+
+Projeto educacional independente, baseado no desafio público da DIO.
