@@ -1,7 +1,0 @@
-Reprodução diagnóstica registrada na preparação do projeto (Node.js).
-N | Esperado | Obtido | Passa
-1 | 1 | 1 | sim
-3 | 6 | 3 | não
-5 | 15 | 5 | não
-10 | 55 | 10 | não
-Diagnóstico: 3 falhas de 4 casos. Não demonstra execução do agente ou correção do estudante.

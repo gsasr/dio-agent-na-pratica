@@ -1,6 +1,6 @@
 # DIO Agent na Prática
 
-> **Status:** quatro etapas práticas e bônus AI Builder registrados; reflexão pessoal e revisão final pendentes. Este projeto ainda não está pronto para submissão à DIO.
+> **Status:** quatro etapas práticas, bônus AI Builder e revisão de portfólio registrados; relato pessoal pendente. Este projeto ainda não está pronto para submissão à DIO.
 
 Desafio de Projeto da [DIO](https://dio.me): configurar o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) e usar suas skills para estudar, praticar e planejar a carreira.
 
@@ -24,12 +24,14 @@ flowchart TD
     H --> M[Modelo de IA]
     A[AGENTS.md] --> H
     K[Persona e base de conhecimento] --> H
-    S[Skills e ferramentas] --> H
+    A --> S[Procedimentos em SKILL.md]
+    S --> H
+    H --> T[Ferramentas autorizadas]
     M --> R[Orientação ou ação autorizada]
     R --> U
 ```
 
-O harness fornece contexto e ferramentas ao modelo. O arquivo AGENTS.md define identidade, regras e seleção de skills; as skills orientam procedimentos específicos, sem garantir a correção de cada resposta. O DIO Agent oficial permanece separado deste repositório de entrega.
+O harness fornece contexto e acesso a ferramentas. O AGENTS.md define a identidade e orienta a leitura dos procedimentos em skills/. Skills descrevem como agir; ferramentas executam operações autorizadas. O diagrama é conceitual: não comprova o acionamento nativo de skills nem chamadas específicas nesta sessão. O DIO Agent oficial permanece separado deste repositório de entrega.
 
 ## Como fazer
 
@@ -37,7 +39,9 @@ O [guia de execução](docs/execucao.md) reúne os quatro prompts obrigatórios,
 
 ## Minha entrega
 
-Os resultados reais estão identificados separadamente das propostas de referência. A DIO aceita prints ou descrição textual fiel.
+Conforme o enunciado da atividade, seção **O Que Entregar**, item de preenchimento do README, é permitida a descrição em texto do pedido e da resposta em vez dos prints. [Trecho da instrução](docs/requisitos-entrega.md).
+
+Os resultados reais estão separados das propostas de referência.
 
 ### Configure
 
@@ -57,20 +61,11 @@ Os resultados reais estão identificados separadamente das propostas de referên
 
 ### Praticar
 
-**Desafio:** somar os inteiros de 1 até N. No exemplo oficial, a variável soma recebe i em cada iteração, perdendo o valor anterior.
+**Desafio:** somar os inteiros de 1 até N. O código inicial sobrescrevia a variável em vez de acumular.
 
-**Dica de referência:** para N = 3, acompanhe a variável em cada passagem e compare com o total parcial esperado. Que informação precisa ser preservada? A solução corrigida deve ser construída pelo estudante.
+**Dica real:** o agente explicou a causa, apresentou a evolução esperada para N = 3 (0 → 1 → 3 → 6), orientou casos de teste e mostrou como emular gets() e print() no Node.js, sem entregar a solução pronta. [Transcrição e avaliação](evidencias/03-praticar.md).
 
-| N | Esperado | Código original | Resultado |
-| ---: | ---: | ---: | --- |
-| 1 | 1 | 1 | Passa |
-| 3 | 6 | 3 | Falha |
-| 5 | 15 | 5 | Falha |
-| 10 | 55 | 10 | Falha |
-
-Teste diagnóstico reproduzível: `node docs/teste-original.mjs`. O código verifica a falha conhecida do exemplo, não a solução do estudante nem a execução do DIO Agent.
-
-**Dica real do agente:** explicou a sobrescrita de `soma`, introduziu o conceito de acumulador, demonstrou a sequência esperada para N = 3 (0 → 1 → 3 → 6) e propôs testes para N = 1, 2, 5 e, se permitido, 0. Não entregou o código corrigido. Veja a [transcrição e avaliação](evidencias/03-praticar.md). Na interação seguinte, o agente confirmou o invariante e orientou a emulação de `gets()` e `print()` com Node.js. A validação complementar em ambiente isolado (Node.js v22.16.0) obteve 6/6 casos aprovados em uma implementação de referência corrigida, incluindo N = 0 (condicionado ao enunciado) e N = 10. [Resultados e reprodução](docs/validacao-pratica.md). Não houve submissão do código à plataforma DIO nem confirmação de execução no computador do estudante.
+**Validação complementar:** diagnóstico original com 3 falhas em 4 casos; implementação corrigida de referência com 6/6 casos aprovados. [Comandos, resultados e limites](docs/validacao-pratica.md). Não houve submissão do código à DIO nem confirmação de execução no computador do estudante.
 
 ### Planejar
 
@@ -83,7 +78,7 @@ Teste diagnóstico reproduzível: `node docs/teste-original.mjs`. O código veri
 | 3 | Seu Primeiro Assistente e o Próximo Passo | Skill, ferramenta simulada e testes | 5 |
 | 4 | Consolidação e entrega do projeto oficial | Evidências, README e reprodução de três cenários | 5 |
 
-Cada semana reserva 2 h de formação, 2 h 30 min de prática e 30 min de avaliação. A página oficial confirma três módulos com três atividades cada; a carga de 6 h foi citada pelo agente, mas não confirmada independentemente nesta revisão. A quarta semana não é um módulo oficial. O plano é uma proposta a executar, não comprovação de conclusão da formação ou do protótipo.
+Cada semana reserva 2 h de formação, 2 h 30 min de prática e 30 min de avaliação. A página oficial confirma três módulos com três atividades cada; a carga de 6 h foi citada pelo agente e corroborada no parecer de portfólio, que indicou o [catálogo oficial em inglês](https://www.dio.me/en/technologies/ia-generativa); o catálogo não pôde ser reaberto nesta revisão. A quarta semana não é um módulo oficial. O plano é uma proposta a executar, não comprovação de conclusão da formação ou do protótipo.
 
 **Resultado real:** planejamento registrado. [Transcrição integral e avaliação](evidencias/04-planejar.md).
 
@@ -115,8 +110,9 @@ O protótipo é uma proposta complementar, não parte obrigatória deste desafio
 
 - [Guia de execução no Codex](docs/execucao.md)
 - [Rubrica de avaliação do agente](docs/avaliacao.md)
-- [Teste de diagnóstico em JavaScript](docs/teste-original.mjs)
-- [Validação complementar e resultados](docs/validacao-pratica.md)
+- [Reprodução dos dois testes e resultados](docs/validacao-pratica.md)
+- [Parecer de portfólio e tratamento das recomendações](evidencias/06-revisao-portfolio.md)
+- [Critérios de entrega e formato das evidências](docs/requisitos-entrega.md)
 - [Registro de evidências e pendências](evidencias/registro.md)
 
 ## Referências

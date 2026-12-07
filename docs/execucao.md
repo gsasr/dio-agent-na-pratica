@@ -86,8 +86,8 @@ Me faça uma pergunta por vez sobre o que aprendi em cada passo e me ajude a org
 
 Registre data, harness, modelo, revisão do agente, pergunta e resposta fiel. Use Win + Shift + S para capturar a área útil, ou copie o texto. Não publique e-mails, tokens, dados pessoais, caminhos de arquivos privados ou dados de clientes.
 
-Envie as quatro evidências ao repositório de entrega, ou compartilhe os textos no chat para atualização do README. Nomes sugeridos: 01-configure.png, 02-estudar.png, 03-praticar.png e 04-planejar.png. Confira a renderização e a rubrica antes de submeter o link do repositório público na DIO. O registro textual é permitido pelas regras.
+Envie as quatro evidências ao repositório de entrega, ou compartilhe os textos no chat para atualização do README. Nomes sugeridos: 01-configure.png, 02-estudar.png, 03-praticar.png e 04-planejar.png. Confira a renderização e a rubrica antes de submeter o link do repositório público na DIO. O registro textual é permitido pelo enunciado da atividade, conforme [trecho da seção O Que Entregar](requisitos-entrega.md).
 
 ## 4. Controle técnico
 
-Com Node.js instalado, execute no repositório de entrega: `node docs/teste-original.mjs`. O teste deve confirmar que três dos quatro casos falham no algoritmo original. Não é um teste de execução do agente.
+Os comandos dos dois testes, seus resultados e limites estão reunidos em [Validação complementar da prática](validacao-pratica.md).

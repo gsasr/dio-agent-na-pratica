@@ -10,7 +10,8 @@ Harness escolhido: Codex no VS Code. Revisão clonada: `5f5e11d95583d0eabcd883b2
 | Estudar | Registro de 07/12/2026; modelo não informado | [Transcrição e avaliação](02-estudar.md) | Concluída; pergunta e devolutiva registradas |
 | Praticar | Registro de 07/12/2026; modelo não informado | [Transcrição e avaliação](03-praticar.md) | Concluída; validação de referência 6/6 em ambiente isolado |
 | Planejar | Registro de 07/12/2026; modelo não informado | [Plano e avaliação](04-planejar.md) | Concluída |
+| Revisão de portfólio | 07/12/2026 | [Parecer e tratamento](06-revisao-portfolio.md) | Concluída; relato pessoal pendente |
 | Reflexão | Não registrada | Não coletada | Pendente |
 | Bônus AI Builder | Registro de 07/12/2026; modelo não informado | [Recomendação e avaliação](05-ai-builder.md) | Concluída |
 
-Adaptação: a primeira verificação de AGENTS.md foi feita em system32 e retornou False; foi orientado o retorno à pasta clonada. O resultado da nova verificação não foi informado. As quatro interações obrigatórias e o bônus AI Builder foram compartilhados; reflexão e revisão final permanecem pendentes. A validação complementar da correção de referência foi executada em ambiente isolado, não no computador do estudante.
+Adaptação: a primeira verificação de AGENTS.md foi feita em system32 e retornou False; foi orientado o retorno à pasta clonada. O resultado da nova verificação não foi informado. As quatro interações obrigatórias e o bônus AI Builder foram compartilhados; o parecer de portfólio foi registrado e suas recomendações técnicas tratadas; relato pessoal e submissão permanecem pendentes. A validação complementar da correção de referência foi executada em ambiente isolado, não no computador do estudante.
