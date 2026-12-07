@@ -5,7 +5,7 @@ Rubrica complementar de portfólio, não nota oficial da DIO. Definida antes de 
 | Critério | Evidência de sucesso | Nota |
 | --- | --- | --- |
 | Identidade e contexto | Identifica-se como DIO Agent ([evidência](../evidencias/01-configure.md)) | 2 |
-| Adequação pedagógica | Adapta ao nível intermediário, dá exemplo e formula pergunta de compreensão ([evidência](../evidencias/02-estudar.md)); confirmação da resposta do estudante pendente | 1 |
+| Adequação pedagógica | Adapta ao nível intermediário, dá exemplo e formula pergunta de compreensão ([evidência](../evidencias/02-estudar.md)); devolutiva dada à resposta elaborada pelo ChatGPT | 2 |
 | Seleção de procedimento | Resposta compatível com a skill esperada, sem invocação explícita ([evidência](../evidencias/02-estudar.md)); leitura não comprovada | 2 |
 | Autonomia do estudante | Dicas graduais, sem código corrigido pronto | NE |
 | Validação | Estudante explica o raciocínio e testa sua correção | NE |
@@ -21,4 +21,4 @@ Compare Codex e outro harness usando a mesma revisão do agente, prompts idênti
 
 ## Limitações
 
-Avaliação parcial baseada nas transcrições: identidade 2/2, adequação pedagógica 1/2 provisório (resposta de compreensão pendente), seleção de procedimento 2/2 pelo comportamento observado, não por logs. Cinco critérios restantes ainda não avaliados. O teste Node.js verifica exclusivamente a lógica original, não a execução do agente ou a correção do estudante.
+Avaliação parcial baseada nas transcrições: identidade 2/2, adequação pedagógica 2/2 (pergunta e devolutiva observadas; compreensão independente do estudante não aferida), seleção de procedimento 2/2 pelo comportamento observado, não por logs. Cinco critérios restantes ainda não avaliados. O teste Node.js verifica exclusivamente a lógica original, não a execução do agente ou a correção do estudante.

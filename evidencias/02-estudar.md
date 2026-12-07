@@ -49,4 +49,31 @@ A definição, analogia, distinções técnicas, exemplo sintético, limitaçõe
 
 Nuance: a [documentação da OpenAI](https://developers.openai.com/blog/skills-agents-sdk) descreve a descoberta progressiva de skills nativas do Codex, enquanto o [AGENTS.md do DIO Agent nesta revisão](https://github.com/digitalinnovationone/dio-agent/blob/5f5e11d95583d0eabcd883b214ef0e51bfb8889c/AGENTS.md) orienta diretamente a seleção e abertura dos arquivos em skills/. Não se deve inferir que a descoberta nativa foi usada nesta sessão.
 
-O exemplo é hipotético, sem integração financeira executada. A pergunta de compreensão foi feita; a resposta do estudante ainda não foi registrada.
+O exemplo é hipotético, sem integração financeira executada. A pergunta de compreensão foi feita; a resposta assistida e a devolutiva seguem abaixo. Não se trata de demonstração independente de compreensão do estudante.
+
+
+## Complemento — verificação de entendimento
+
+### Resposta elaborada pelo ChatGPT a pedido do estudante, para encaminhamento ao DIO Agent
+
+Eu documentaria a tolerância de até R$ 10 no `SKILL.md`, descrevendo a regra de negócio, os critérios de conferência e o procedimento para tratar exceções.
+
+Entretanto, não deixaria a aplicação dessa regra exclusivamente sob responsabilidade do modelo de IA. Implementaria uma validação determinística no código ou no sistema financeiro, garantindo que divergências superiores a R$ 10 fossem encaminhadas obrigatoriamente para revisão humana.
+
+Para evitar inconsistências, manteria o valor da tolerância em uma configuração centralizada e versionada, consultada tanto pelo agente quanto pelo sistema.
+
+Também implementaria testes automatizados para validar os limites da regra, considerando divergências de R$ 0, R$ 9,99, R$ 10 e R$ 10,01, além de mecanismos de auditoria e rastreabilidade das decisões.
+
+Meu entendimento é que a skill orienta o comportamento do agente, enquanto o software garante o cumprimento das regras críticas de negócio. A inteligência artificial não deve ter autonomia para ignorar ou modificar essas regras sem autorização.
+
+### Devolutiva do DIO Agent (transcrição fornecida pelo estudante)
+
+Você entendeu bem. A **skill orienta o agente** sobre como conduzir a conferência e lidar com exceções. O **software aplica a regra** e exige revisão humana quando a divergência ultrapassa o limite.
+
+Sua ideia de centralizar a configuração resolve um detalhe importante: no `SKILL.md`, eu documentaria **onde consultar a tolerância vigente** e o que fazer com o resultado da validação. Os R$ 10 ficariam na configuração versionada, para que uma mudança de política tenha uma única origem.
+
+Se a regra vale para divergências nos dois sentidos, compare a **diferença absoluta em centavos**. Com os casos que você propôs, R$ 0, R$ 9,99 e R$ 10 ficam dentro da tolerância, e R$ 10,01 exige revisão. Para auditoria, registre a diferença calculada, a versão da configuração aplicada e o encaminhamento. Assim, você consegue explicar uma decisão antiga mesmo depois que a tolerância mudar.
+
+### Avaliação complementar
+
+O agente refinou a proposta assistida ao evitar duplicação do limite no texto da skill, ao recomendar aritmética inteira em centavos para divergências bidirecionais e ao identificar os dados mínimos de auditoria. São recomendações conceituais, não implementação ou testes efetivamente executados. A etapa Estudar foi registrada; a autoria assistida não permite aferir compreensão independente.
