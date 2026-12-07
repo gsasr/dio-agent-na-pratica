@@ -1,6 +1,6 @@
 # DIO Agent na Prática
 
-> **Status:** documentação de preparação publicada; execução no Codex e evidências do estudante pendentes. Este projeto ainda não está pronto para submissão à DIO.
+> **Status:** configuração registrada; demais etapas de execução no Codex e evidências pendentes. Este projeto ainda não está pronto para submissão à DIO.
 
 Desafio de Projeto da [DIO](https://dio.me): configurar o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) e usar suas skills para estudar, praticar e planejar a carreira.
 
@@ -37,7 +37,7 @@ O [guia de execução](docs/execucao.md) reúne os quatro prompts obrigatórios,
 
 ## Minha entrega
 
-Os resultados abaixo são preparação documentada com auxílio do ChatGPT, não transcrições do agente instalado. As evidências reais serão registradas conforme a execução; a DIO aceita prints ou descrição textual fiel.
+Os resultados reais estão identificados separadamente das propostas de referência preparadas com auxílio do ChatGPT. A DIO aceita prints ou descrição textual fiel.
 
 ### Configure
 
@@ -45,7 +45,7 @@ Os resultados abaixo são preparação documentada com auxílio do ChatGPT, não
 
 **Critério:** identificar-se como DIO Agent e explicar seu papel como mentor de tecnologia, sem entregar respostas prontas. Conferir a pasta do agente, a revisão de origem e o modelo usado.
 
-**Resultado real:** ainda não coletado.
+**Resultado real:** etapa concluída. O agente se identificou espontaneamente como DIO Agent, apresentou quatro formas de apoio e perguntou qual era o objetivo de estudo. Veja a [transcrição da interação](evidencias/01-configure.md). Revisão clonada: `5f5e11d95583d0eabcd883b214ef0e51bfb8889c`; modelo específico não informado. A identidade foi validada pelo comportamento observado, não por inspeção dos logs do harness.
 
 ### Estudar
 

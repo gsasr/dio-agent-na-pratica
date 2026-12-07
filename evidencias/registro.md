@@ -2,15 +2,15 @@
 
 Controle de execução; não é evidência por si só.
 
-Harness escolhido: Codex no VS Code. Modelo efetivo, data e revisão do DIO Agent: ainda não registrados.
+Harness escolhido: Codex no VS Code. Revisão clonada: `5f5e11d95583d0eabcd883b214ef0e51bfb8889c`. Modelo efetivo não informado.
 
 | Etapa | Data/modelo | Evidência real | Estado |
 | --- | --- | --- | --- |
-| Configure | Não registrada | Não coletada | Pendente |
+| Configure | Registro de 07/12/2026; modelo não informado | [Transcrição](01-configure.md) | Concluída |
 | Estudar | Não registrada | Não coletada | Pendente |
 | Praticar | Não registrada | Não coletada | Pendente |
 | Planejar | Não registrada | Não coletada | Pendente |
 | Reflexão | Não registrada | Não coletada | Pendente |
 | Bônus AI Builder | Não registrada | Não coletada | Opcional |
 
-Adaptações de instalação ou modelo: ainda não registradas. Nenhuma interação local foi confirmada. Registrar o que aconteceu de fato, sem dados pessoais.
+Adaptação: a primeira verificação de AGENTS.md foi feita em system32 e retornou False; foi orientado o retorno à pasta clonada. O resultado da nova verificação não foi informado. A primeira interação foi compartilhada pelo estudante; as demais permanecem pendentes.
