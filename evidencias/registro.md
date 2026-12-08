@@ -12,7 +12,7 @@ Harness escolhido: Codex no VS Code. Revisão clonada: `5f5e11d95583d0eabcd883b2
 | Planejar | Registro de 07/12/2026; modelo não informado | [Plano e avaliação](04-planejar.md) | Concluída |
 | Revisão de portfólio | 07/12/2026 | [Parecer e tratamento](06-revisao-portfolio.md) | Concluída |
 | Reflexão | 07/12/2026 | [Relato pessoal aprovado](../README.md#como-foi-para-você) | Concluída |
-| Submissão na DIO | Não registrada | Link do repositório público | Pendente |
+| Conclusão na DIO | Certificado emitido em 07/12/2026 | Certificado da atividade DIO Agent na Prática | Concluída |
 | Bônus AI Builder | Registro de 07/12/2026; modelo não informado | [Recomendação e avaliação](05-ai-builder.md) | Concluída |
 
-Adaptação: a primeira verificação de AGENTS.md foi feita em system32 e retornou False; foi orientado o retorno à pasta clonada. O resultado da nova verificação não foi informado. As quatro interações obrigatórias e o bônus AI Builder foram compartilhados; o parecer de portfólio foi registrado e suas recomendações técnicas tratadas; relato pessoal aprovado e registrado; submissão do link na DIO permanece pendente. A validação complementar da correção de referência foi executada em ambiente isolado, não no computador do estudante.
+Adaptação: a primeira verificação de AGENTS.md foi feita em system32 e retornou False; foi orientado o retorno à pasta clonada. O resultado da nova verificação não foi informado. As quatro interações obrigatórias e o bônus AI Builder foram compartilhados; o parecer de portfólio foi registrado e suas recomendações técnicas tratadas; relato pessoal aprovado e registrado; o comprovante específico de envio do link não consta neste registro. A validação complementar da correção de referência foi executada em ambiente isolado, não no computador do estudante.
