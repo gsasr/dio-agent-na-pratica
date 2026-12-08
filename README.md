@@ -1,8 +1,14 @@
 # DIO Agent na Prática
 
-> **Status:** entrega preparada e revisada, com as quatro etapas obrigatórias, relato pessoal e bônus documentados. Submissão do link na DIO pendente.
+> **Status:** Atividade certificada pela DIO em 07/12/2026. As quatro etapas, o relato e o bônus estão documentados. O comprovante específico de envio deste link não consta no registro do projeto.
 
 Desafio de Projeto da [DIO](https://dio.me): configurar o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) e usar suas skills para estudar, praticar e planejar a carreira.
+
+## Evidências da prática
+
+- [Configuração no VS Code e primeira interação](evidencias/01-configure.md).
+- [Rubrica de avaliação](docs/avaliacao.md) e [validação reproduzível da correção de referência](docs/validacao-pratica.md).
+- [Plano de estudos e avaliação do agente](evidencias/04-planejar.md).
 
 ## Ambiente e objetivos
 
